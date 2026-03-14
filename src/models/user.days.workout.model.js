@@ -1,9 +1,19 @@
 const mongoose = require("mongoose");
 
-const cleaningItem = new mongoose.Schema(
+const userDaysWorkoutModel = new mongoose.Schema(
   {
-    name: {
-      type: {},
+    day: {
+      type: String,
+      required: true,
+    },
+    workout_id: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "workout",
+      required: true,
+    },
+    user_id: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "user",
       required: true,
     },
   },
@@ -14,4 +24,4 @@ const cleaningItem = new mongoose.Schema(
   },
 );
 
-module.exports = mongoose.model("user", cleaningItem);
+module.exports = mongoose.model("user_days_workouts", userDaysWorkoutModel);

@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const userModel = new mongoose.Schema(
   {
     name: {
-      type: {},
+      type: Object,
       required: true,
     },
     phone: {
@@ -18,6 +18,10 @@ const userModel = new mongoose.Schema(
       type: String,
       required: true,
       enum: ["member", "admin", "hub"],
+    },
+    hub_id: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "hub",
     },
     permission: {
       type: [String],

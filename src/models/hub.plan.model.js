@@ -2,11 +2,16 @@ const mongoose = require("mongoose");
 
 const hubPlanModel = new mongoose.Schema(
   {
-    name: {
-      type: {},
+    hub_id: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "hub",
       required: true,
     },
-    days: Number,
+    name: {
+      type: Object,
+      required: true,
+    },
+    duration_in_days: Number,
     price: Number,
     discount_price: Number,
   },

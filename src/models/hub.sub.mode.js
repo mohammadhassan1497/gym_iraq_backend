@@ -6,6 +6,10 @@ const hubSubModel = new mongoose.Schema(
       type: Number,
       required: true,
     },
+    duration_in_days: {
+      type: Number,
+      required: true,
+    },
     start_date: {
       type: Date,
       required: true,
@@ -14,7 +18,7 @@ const hubSubModel = new mongoose.Schema(
       type: Date,
       required: true,
     },
-    
+    discount_price: Number,
   },
   {
     timestamps: true,

@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const hubModel = new mongoose.Schema(
   {
     name: {
-      type: {},
+      type: Object,
       required: true,
     },
     balance: {
